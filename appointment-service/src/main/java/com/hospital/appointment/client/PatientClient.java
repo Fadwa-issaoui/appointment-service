@@ -9,5 +9,5 @@ import org.springframework.web.bind.annotation.PathVariable;
 public interface PatientClient {
 
     @GetMapping("/api/patients/{id}")
-    PatientDTO getPatientById(@PathVariable("id") Long id);
+    PatientDTO getPatientById(@PathVariable("id") String id);
 }

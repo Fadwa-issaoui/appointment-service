@@ -18,7 +18,7 @@ public class Appointment {
     private Long id;
 
     @Column(nullable = false)
-    private Long patientId;
+    private String patientId;
 
     @Column(nullable = false)
     private String doctorName;
